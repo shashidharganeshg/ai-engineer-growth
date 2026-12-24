@@ -1,6 +1,6 @@
-# STAR Answer: <Prompt>
+# STAR Reflection: <Topic>
 
-**Date:** YYYY-MM-DD | **Skill shown:** | **Spoken length:** __ min (aim for about 2)
+**Date:** YYYY-MM-DD | **Skill practiced:**
 
 ## Situation
 
@@ -26,8 +26,8 @@ The outcome, with a real number where you have one.
 
 What you learned and what you would do differently.
 
-## Likely Follow-Up Questions
+## Open Questions
 
 -
 
-## 30-Second Version
+## Short Summary

@@ -1,19 +1,19 @@
-# Interview Prep
+# AI Engineer Growth
 
-My preparation tracker for Forward Deployed Engineer (FDE) and AI Engineer roles.
+My self-improvement tracker for becoming a better AI Engineer.
 
-![Interview Readiness](progress-card.svg)
+![AI Engineer Growth](progress-card.svg)
 
 ## Progress
 
 <!-- PROGRESS:START -->
 | Track | Progress | Percentage | Done/Total |
 | --- | --- | ---: | ---: |
-| [DSA (NeetCode 150)](dsa/checklist.md) | `░░░░░░░░░░░░░░░░░░░░` | 0% | 0/150 |
+| [Data Structures & Algorithms](dsa/checklist.md) | `░░░░░░░░░░░░░░░░░░░░` | 0% | 0/150 |
 | [System Design](system-design/checklist.md) | `░░░░░░░░░░░░░░░░░░░░` | 0% | 0/20 |
-| [AI / FDE Scenarios](ai-fde-scenarios/checklist.md) | `░░░░░░░░░░░░░░░░░░░░` | 0% | 0/25 |
-| [Behavioral (STAR)](behavioral-star/checklist.md) | `░░░░░░░░░░░░░░░░░░░░` | 0% | 0/25 |
-| [Aptitude](aptitude/checklist.md) | `░░░░░░░░░░░░░░░░░░░░` | 0% | 0/50 |
+| [AI Engineering Scenarios](ai-fde-scenarios/checklist.md) | `░░░░░░░░░░░░░░░░░░░░` | 0% | 0/25 |
+| [Communication & Leadership](behavioral-star/checklist.md) | `░░░░░░░░░░░░░░░░░░░░` | 0% | 0/25 |
+| [Aptitude & Problem Solving](aptitude/checklist.md) | `░░░░░░░░░░░░░░░░░░░░` | 0% | 0/50 |
 | **Overall** | `░░░░░░░░░░░░░░░░░░░░` | **0%** | **0/270** |
 <!-- PROGRESS:END -->
 
@@ -22,11 +22,18 @@ My preparation tracker for Forward Deployed Engineer (FDE) and AI Engineer roles
 1. Open a `checklist.md` from the table above and select the edit (pencil) icon.
 2. Change `- [ ]` to `- [x]` and commit to `main`.
 
-GitHub Actions then updates the table and card. To update them locally, run `python3 scripts/update_progress.py`.
+## Add an Item
+
+Add a line like this under any heading in a `checklist.md`, then commit to `main`:
+
+```markdown
+- [ ] New topic
+```
+
+After either change, GitHub Actions updates the table and card. To update them locally, run `python3 scripts/update_progress.py`.
 
 ## Templates
 
 - [System design](system-design/template.md)
-- [AI / FDE scenario](ai-fde-scenarios/template.md)
-- [STAR answer](behavioral-star/star-template.md)
-- [Aptitude daily log](aptitude/daily-log-template.md)
+- [AI engineering scenario](ai-fde-scenarios/template.md)
+- [STAR reflection](behavioral-star/star-template.md)

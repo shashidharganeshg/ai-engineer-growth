@@ -1,45 +1,47 @@
-# Behavioral & HR Checklist
+# Communication & Leadership
 
-Target: 25 prompts. Draft each answer with [star-template.md](star-template.md), then change `[ ]` to `[x]`.
+Reflect on real experiences with [star-template.md](star-template.md), then change `[ ]` to `[x]`.
 
-This repository is public: keep confidential employer and customer details out of your answers.
+To add an item, add a line like `- [ ] New topic` under any heading. Totals update automatically.
 
-## Introduction & Motivation (6)
+This repository is public: keep confidential employer and customer details out of your notes.
 
-- [ ] Tell me about yourself
-- [ ] Why do you want to be a Forward Deployed Engineer or AI Engineer?
-- [ ] Why this company?
-- [ ] Why are you looking to leave your current role?
-- [ ] What are your greatest strengths?
-- [ ] What is a weakness you are actively improving?
+## Self-Awareness & Direction
 
-## Ownership & Delivery (7)
+- [ ] Summarize my professional story clearly
+- [ ] Define what motivates me about AI engineering
+- [ ] Describe the kind of team and culture where I do my best work
+- [ ] Set career goals for the next year and the next five years
+- [ ] Identify my strengths and how to use them more
+- [ ] Pick one weakness and make an improvement plan
 
-- [ ] Describe the project you are most proud of
-- [ ] Tell me about a time you failed
-- [ ] Tell me about a time you delivered under a tight deadline
-- [ ] Describe a time you took ownership beyond your role
-- [ ] Tell me about a decision you made with incomplete information
-- [ ] Describe a time you simplified a complex process or system
-- [ ] Tell me about a production issue you helped resolve
+## Ownership & Delivery
 
-## Collaboration & Conflict (6)
+- [ ] Reflect on the project I am most proud of
+- [ ] Learn from a failure
+- [ ] Deliver well under a tight deadline
+- [ ] Take ownership beyond my role
+- [ ] Make a sound decision with incomplete information
+- [ ] Simplify a complex process or system
+- [ ] Review a production issue and its lessons
 
-- [ ] Tell me about a disagreement with a teammate
-- [ ] Describe a time you disagreed with your manager
-- [ ] Tell me about difficult feedback you received
-- [ ] Describe a time you influenced others without authority
-- [ ] Tell me about a time you mentored or helped a colleague
-- [ ] Describe working with a difficult stakeholder
+## Collaboration & Conflict
 
-## Customer & Adaptability (4)
+- [ ] Work through a disagreement with a teammate
+- [ ] Disagree with a manager constructively
+- [ ] Act on difficult feedback
+- [ ] Influence others without authority
+- [ ] Mentor or help a colleague
+- [ ] Build trust with a difficult stakeholder
 
-- [ ] Tell me about a time you turned an unclear customer need into a solution
-- [ ] Describe explaining a technical concept to a non-technical audience
-- [ ] Tell me about a time you had to learn something quickly
-- [ ] Describe a time priorities changed suddenly
+## Customer Focus & Adaptability
 
-## Closing (2)
+- [ ] Turn an unclear customer need into a solution
+- [ ] Explain a technical concept to a non-technical audience
+- [ ] Learn an unfamiliar skill quickly
+- [ ] Adapt when priorities change suddenly
 
-- [ ] Where do you see yourself in five years?
-- [ ] What are your salary expectations, and what questions do you have for us?
+## Communication Skills
+
+- [ ] Ask better questions in technical discussions
+- [ ] Present and defend the value of my work

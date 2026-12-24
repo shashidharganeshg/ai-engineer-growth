@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="314" viewBox="0 0 495 314" role="img" aria-labelledby="title desc">
-<title id="title">Interview Readiness</title>
+<title id="title">AI Engineer Growth</title>
 <desc id="desc">0/270 completed, 0% overall</desc>
 <rect x="0.5" y="0.5" width="494" height="313" rx="8" fill="#0d1117" stroke="#30363d"/>
 <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<text x="25" y="36" font-size="18" font-weight="600" fill="#e6edf3">Interview Readiness</text>
-<text x="25" y="57" font-size="12" fill="#8b949e">Forward Deployed Engineer &amp; AI Engineer</text>
+<text x="25" y="36" font-size="18" font-weight="600" fill="#e6edf3">AI Engineer Growth</text>
+<text x="25" y="57" font-size="12" fill="#8b949e">Becoming a better AI Engineer, one topic at a time</text>
 <text x="470" y="36" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="end">0%</text>
 <text x="470" y="57" font-size="12" fill="#8b949e" text-anchor="end">0/270 done</text>
-<text x="25" y="88" font-size="13" fill="#e6edf3">DSA (NeetCode 150)</text>
+<text x="25" y="88" font-size="13" fill="#e6edf3">Data Structures &amp; Algorithms</text>
 <text x="470" y="88" font-size="12" fill="#8b949e" text-anchor="end">0/150 · <tspan fill="#ffa116" font-weight="600">0%</tspan></text>
 <rect x="25" y="97" width="445" height="8" rx="4" fill="#21262d"/>
 <text x="25" y="128" font-size="13" fill="#e6edf3">System Design</text>
 <text x="470" y="128" font-size="12" fill="#8b949e" text-anchor="end">0/20 · <tspan fill="#58a6ff" font-weight="600">0%</tspan></text>
 <rect x="25" y="137" width="445" height="8" rx="4" fill="#21262d"/>
-<text x="25" y="168" font-size="13" fill="#e6edf3">AI / FDE Scenarios</text>
+<text x="25" y="168" font-size="13" fill="#e6edf3">AI Engineering Scenarios</text>
 <text x="470" y="168" font-size="12" fill="#8b949e" text-anchor="end">0/25 · <tspan fill="#bc8cff" font-weight="600">0%</tspan></text>
 <rect x="25" y="177" width="445" height="8" rx="4" fill="#21262d"/>
-<text x="25" y="208" font-size="13" fill="#e6edf3">Behavioral (STAR)</text>
+<text x="25" y="208" font-size="13" fill="#e6edf3">Communication &amp; Leadership</text>
 <text x="470" y="208" font-size="12" fill="#8b949e" text-anchor="end">0/25 · <tspan fill="#3fb950" font-weight="600">0%</tspan></text>
 <rect x="25" y="217" width="445" height="8" rx="4" fill="#21262d"/>
-<text x="25" y="248" font-size="13" fill="#e6edf3">Aptitude</text>
+<text x="25" y="248" font-size="13" fill="#e6edf3">Aptitude &amp; Problem Solving</text>
 <text x="470" y="248" font-size="12" fill="#8b949e" text-anchor="end">0/50 · <tspan fill="#f778ba" font-weight="600">0%</tspan></text>
 <rect x="25" y="257" width="445" height="8" rx="4" fill="#21262d"/>
 <text x="25" y="298" font-size="11" fill="#8b949e">Last updated: 2026-12-24</text>

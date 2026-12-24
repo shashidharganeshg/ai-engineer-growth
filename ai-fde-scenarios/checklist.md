@@ -1,8 +1,10 @@
-# AI / FDE Scenarios Checklist
+# AI Engineering Scenarios
 
-Target: 25 scenarios. Copy [template.md](template.md) for each write-up, then change `[ ]` to `[x]`.
+Copy [template.md](template.md) for each write-up, then change `[ ]` to `[x]`.
 
-## Customer Discovery & Delivery (5)
+To add an item, add a line like `- [ ] New topic` under any heading. Totals update automatically.
+
+## Customer Discovery & Delivery
 
 - [ ] A customer asks for "an AI chatbot" with no defined problem: run discovery and scope a first use case
 - [ ] An executive wants a production launch in two weeks: negotiate scope and define a credible pilot
@@ -10,7 +12,7 @@ Target: 25 scenarios. Copy [template.md](template.md) for each write-up, then ch
 - [ ] The customer's security team blocks the deployment: work through their data-handling concerns
 - [ ] Customer stakeholders disagree on success: align them on measurable acceptance criteria
 
-## RAG (5)
+## RAG
 
 - [ ] The assistant gives confident answers that contradict the source documents: find and fix the root cause
 - [ ] Retrieval misses exact part numbers and acronyms: design a hybrid search fix
@@ -18,7 +20,7 @@ Target: 25 scenarios. Copy [template.md](template.md) for each write-up, then ch
 - [ ] Users can see content from documents they cannot access: enforce permissions at retrieval time
 - [ ] Scanned PDFs and complex tables produce poor answers: redesign parsing and chunking
 
-## Agents (5)
+## Agents
 
 - [ ] An agent loops on tool calls and burns budget: add limits, state, and stop conditions
 - [ ] An agent must update CRM records: design approvals, idempotency, and rollback
@@ -26,7 +28,7 @@ Target: 25 scenarios. Copy [template.md](template.md) for each write-up, then ch
 - [ ] A legacy system has no API: integrate an agent safely and reliably
 - [ ] Decide between a single agent, multiple agents, and a deterministic workflow for claims processing
 
-## Evaluation (5)
+## Evaluation
 
 - [ ] The customer asks "how do we know it works?": build a golden dataset and scorecard
 - [ ] An LLM judge disagrees with domain experts: calibrate it
@@ -34,7 +36,7 @@ Target: 25 scenarios. Copy [template.md](template.md) for each write-up, then ch
 - [ ] Offline metrics look good but user feedback is poor: close the gap
 - [ ] Prompt changes keep causing regressions: add evals to CI
 
-## Deployment & Operations (5)
+## Deployment & Operations
 
 - [ ] Deploy an LLM application inside a customer VPC with no public internet access
 - [ ] P95 latency is 12 seconds and the target is 3: find and prioritize improvements

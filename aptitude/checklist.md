@@ -1,65 +1,67 @@
-# Aptitude Checklist
+# Aptitude & Problem Solving
 
-Target: 50 daily checkpoints. Log practice with [daily-log-template.md](daily-log-template.md), then change `[ ]` to `[x]`.
+Change `[ ]` to `[x]` when a topic is done.
 
-## Quantitative Aptitude (15)
+To add an item, add a line like `- [ ] New topic` under any heading. Totals update automatically.
 
-- [ ] Day 01: Percentages
-- [ ] Day 02: Profit, loss, and discount
-- [ ] Day 03: Ratio and proportion
-- [ ] Day 04: Averages and weighted averages
-- [ ] Day 05: Mixtures and alligation
-- [ ] Day 06: Simple and compound interest
-- [ ] Day 07: Time and work
-- [ ] Day 08: Pipes and cisterns
-- [ ] Day 09: Time, speed, and distance
-- [ ] Day 10: Trains, boats, and streams
-- [ ] Day 11: Number systems and divisibility
-- [ ] Day 12: HCF, LCM, and remainders
-- [ ] Day 13: Problems on ages
-- [ ] Day 14: Sequences and series
-- [ ] Day 15: Timed mixed quantitative set
+## Quantitative Aptitude
 
-## Probability & Statistics (12)
+- [ ] Percentages
+- [ ] Profit, loss, and discount
+- [ ] Ratio and proportion
+- [ ] Averages and weighted averages
+- [ ] Mixtures and alligation
+- [ ] Simple and compound interest
+- [ ] Time and work
+- [ ] Pipes and cisterns
+- [ ] Time, speed, and distance
+- [ ] Trains, boats, and streams
+- [ ] Number systems and divisibility
+- [ ] HCF, LCM, and remainders
+- [ ] Problems on ages
+- [ ] Sequences and series
+- [ ] Mixed quantitative practice
 
-- [ ] Day 16: Permutations
-- [ ] Day 17: Combinations
-- [ ] Day 18: Basic probability with coins, dice, and cards
-- [ ] Day 19: Conditional probability
-- [ ] Day 20: Bayes' theorem and medical test problems
-- [ ] Day 21: Independent and mutually exclusive events
-- [ ] Day 22: Expected value
-- [ ] Day 23: Binomial distribution
-- [ ] Day 24: Normal distribution and z-scores
-- [ ] Day 25: Mean, median, variance, and standard deviation
-- [ ] Day 26: Hypothesis testing and p-values
-- [ ] Day 27: Timed mixed probability set
+## Probability & Statistics
 
-## Puzzles (11)
+- [ ] Permutations
+- [ ] Combinations
+- [ ] Basic probability with coins, dice, and cards
+- [ ] Conditional probability
+- [ ] Bayes' theorem and medical test problems
+- [ ] Independent and mutually exclusive events
+- [ ] Expected value
+- [ ] Binomial distribution
+- [ ] Normal distribution and z-scores
+- [ ] Mean, median, variance, and standard deviation
+- [ ] Hypothesis testing and p-values
+- [ ] Mixed probability practice
 
-- [ ] Day 28: Monty Hall problem
-- [ ] Day 29: Birthday paradox
-- [ ] Day 30: Two eggs and 100 floors
-- [ ] Day 31: 25 horses and 5 tracks
-- [ ] Day 32: 12 balls and a balance scale
-- [ ] Day 33: Water jug measurement
-- [ ] Day 34: Bridge and torch crossing
-- [ ] Day 35: Burning ropes
-- [ ] Day 36: 100 prisoners and a light bulb
-- [ ] Day 37: Poisoned wine bottles
-- [ ] Day 38: Clock angle problems
+## Puzzles
 
-## Logical Reasoning (12)
+- [ ] Monty Hall problem
+- [ ] Birthday paradox
+- [ ] Two eggs and 100 floors
+- [ ] 25 horses and 5 tracks
+- [ ] 12 balls and a balance scale
+- [ ] Water jug measurement
+- [ ] Bridge and torch crossing
+- [ ] Burning ropes
+- [ ] 100 prisoners and a light bulb
+- [ ] Poisoned wine bottles
+- [ ] Clock angle problems
 
-- [ ] Day 39: Number and letter series
-- [ ] Day 40: Coding and decoding
-- [ ] Day 41: Blood relations
-- [ ] Day 42: Direction sense
-- [ ] Day 43: Linear seating arrangements
-- [ ] Day 44: Circular seating arrangements
-- [ ] Day 45: Syllogisms
-- [ ] Day 46: Logical deductions and truth-tellers
-- [ ] Day 47: Data sufficiency
-- [ ] Day 48: Data interpretation with tables and charts
-- [ ] Day 49: Estimation and guesstimates
-- [ ] Day 50: Full timed mock test
+## Logical Reasoning
+
+- [ ] Number and letter series
+- [ ] Coding and decoding
+- [ ] Blood relations
+- [ ] Direction sense
+- [ ] Linear seating arrangements
+- [ ] Circular seating arrangements
+- [ ] Syllogisms
+- [ ] Logical deductions and truth-tellers
+- [ ] Data sufficiency
+- [ ] Data interpretation with tables and charts
+- [ ] Estimation and guesstimates
+- [ ] Mixed logical reasoning practice

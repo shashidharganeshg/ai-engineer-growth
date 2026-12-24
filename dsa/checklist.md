@@ -1,8 +1,10 @@
-# DSA Checklist: NeetCode 150
+# Data Structures & Algorithms
 
-Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
+Starting list: NeetCode 150. Change `[ ]` to `[x]` when a problem is done.
 
-## Arrays & Hashing (9)
+To add an item, add a line like `- [ ] New topic` under any heading. Totals update automatically.
+
+## Arrays & Hashing
 
 - [ ] Contains Duplicate
 - [ ] Valid Anagram
@@ -14,7 +16,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Valid Sudoku
 - [ ] Longest Consecutive Sequence
 
-## Two Pointers (5)
+## Two Pointers
 
 - [ ] Valid Palindrome
 - [ ] Two Sum II - Input Array Is Sorted
@@ -22,7 +24,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Container With Most Water
 - [ ] Trapping Rain Water
 
-## Sliding Window (6)
+## Sliding Window
 
 - [ ] Best Time to Buy and Sell Stock
 - [ ] Longest Substring Without Repeating Characters
@@ -31,7 +33,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Minimum Window Substring
 - [ ] Sliding Window Maximum
 
-## Stack (7)
+## Stack
 
 - [ ] Valid Parentheses
 - [ ] Min Stack
@@ -41,7 +43,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Car Fleet
 - [ ] Largest Rectangle in Histogram
 
-## Binary Search (7)
+## Binary Search
 
 - [ ] Binary Search
 - [ ] Search a 2D Matrix
@@ -51,7 +53,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Time Based Key-Value Store
 - [ ] Median of Two Sorted Arrays
 
-## Linked List (11)
+## Linked List
 
 - [ ] Reverse Linked List
 - [ ] Merge Two Sorted Lists
@@ -65,7 +67,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Merge K Sorted Lists
 - [ ] Reverse Nodes in K-Group
 
-## Trees (15)
+## Trees
 
 - [ ] Invert Binary Tree
 - [ ] Maximum Depth of Binary Tree
@@ -83,7 +85,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Binary Tree Maximum Path Sum
 - [ ] Serialize and Deserialize Binary Tree
 
-## Heap / Priority Queue (7)
+## Heap / Priority Queue
 
 - [ ] Kth Largest Element in a Stream
 - [ ] Last Stone Weight
@@ -93,7 +95,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Design Twitter
 - [ ] Find Median From Data Stream
 
-## Backtracking (9)
+## Backtracking
 
 - [ ] Subsets
 - [ ] Combination Sum
@@ -105,13 +107,13 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Letter Combinations of a Phone Number
 - [ ] N-Queens
 
-## Tries (3)
+## Tries
 
 - [ ] Implement Trie (Prefix Tree)
 - [ ] Design Add and Search Words Data Structure
 - [ ] Word Search II
 
-## Graphs (13)
+## Graphs
 
 - [ ] Number of Islands
 - [ ] Max Area of Island
@@ -127,7 +129,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Redundant Connection
 - [ ] Word Ladder
 
-## Advanced Graphs (6)
+## Advanced Graphs
 
 - [ ] Reconstruct Itinerary
 - [ ] Min Cost to Connect All Points
@@ -136,7 +138,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Alien Dictionary
 - [ ] Cheapest Flights Within K Stops
 
-## 1-D Dynamic Programming (12)
+## 1-D Dynamic Programming
 
 - [ ] Climbing Stairs
 - [ ] Min Cost Climbing Stairs
@@ -151,7 +153,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Longest Increasing Subsequence
 - [ ] Partition Equal Subset Sum
 
-## 2-D Dynamic Programming (11)
+## 2-D Dynamic Programming
 
 - [ ] Unique Paths
 - [ ] Longest Common Subsequence
@@ -165,7 +167,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Burst Balloons
 - [ ] Regular Expression Matching
 
-## Greedy (8)
+## Greedy
 
 - [ ] Maximum Subarray
 - [ ] Jump Game
@@ -176,7 +178,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Partition Labels
 - [ ] Valid Parenthesis String
 
-## Intervals (6)
+## Intervals
 
 - [ ] Insert Interval
 - [ ] Merge Intervals
@@ -185,7 +187,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Meeting Rooms II
 - [ ] Minimum Interval to Include Each Query
 
-## Math & Geometry (8)
+## Math & Geometry
 
 - [ ] Rotate Image
 - [ ] Spiral Matrix
@@ -196,7 +198,7 @@ Target: 150 problems. Mark a problem done by changing `[ ]` to `[x]`.
 - [ ] Multiply Strings
 - [ ] Detect Squares
 
-## Bit Manipulation (7)
+## Bit Manipulation
 
 - [ ] Single Number
 - [ ] Number of 1 Bits

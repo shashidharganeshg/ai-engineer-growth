@@ -12,11 +12,11 @@ README = ROOT / "README.md"
 CARD = ROOT / "progress-card.svg"
 
 TRACKS = [
-    ("DSA (NeetCode 150)", "dsa", "#ffa116"),
+    ("Data Structures & Algorithms", "dsa", "#ffa116"),
     ("System Design", "system-design", "#58a6ff"),
-    ("AI / FDE Scenarios", "ai-fde-scenarios", "#bc8cff"),
-    ("Behavioral (STAR)", "behavioral-star", "#3fb950"),
-    ("Aptitude", "aptitude", "#f778ba"),
+    ("AI Engineering Scenarios", "ai-fde-scenarios", "#bc8cff"),
+    ("Communication & Leadership", "behavioral-star", "#3fb950"),
+    ("Aptitude & Problem Solving", "aptitude", "#f778ba"),
 ]
 
 START = "<!-- PROGRESS:START -->"
@@ -80,15 +80,15 @@ def render_card(rows, done, total, updated):
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
-        '<title id="title">Interview Readiness</title>',
+        '<title id="title">AI Engineer Growth</title>',
         f'<desc id="desc">{escape(summary)}</desc>',
         f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="8" '
         'fill="#0d1117" stroke="#30363d"/>',
         f'<g font-family="{FONT}">',
         f'<text x="{pad}" y="36" font-size="18" font-weight="600" fill="#e6edf3">'
-        "Interview Readiness</text>",
+        "AI Engineer Growth</text>",
         f'<text x="{pad}" y="57" font-size="12" fill="#8b949e">'
-        "Forward Deployed Engineer &amp; AI Engineer</text>",
+        "Becoming a better AI Engineer, one topic at a time</text>",
         f'<text x="{right}" y="36" font-size="18" font-weight="600" fill="#e6edf3" '
         f'text-anchor="end">{format_percent(done, total)}</text>',
         f'<text x="{right}" y="57" font-size="12" fill="#8b949e" text-anchor="end">'

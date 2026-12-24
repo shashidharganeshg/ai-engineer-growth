@@ -1,8 +1,10 @@
-# System Design Checklist
+# System Design
 
-Target: 20 cases. Copy [template.md](template.md) for each write-up, then change `[ ]` to `[x]`.
+Copy [template.md](template.md) for each write-up, then change `[ ]` to `[x]`.
 
-## Classic Systems (10)
+To add an item, add a line like `- [ ] New topic` under any heading. Totals update automatically.
+
+## Classic Systems
 
 - [ ] URL shortener
 - [ ] Distributed rate limiter
@@ -15,7 +17,7 @@ Target: 20 cases. Copy [template.md](template.md) for each write-up, then change
 - [ ] Payment system with idempotency and reconciliation
 - [ ] Search autocomplete
 
-## AI Systems (10)
+## AI Systems
 
 - [ ] Enterprise RAG platform with document-level permissions
 - [ ] LLM gateway with routing, fallback, quotas, and cost tracking
