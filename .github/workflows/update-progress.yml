@@ -1,0 +1,40 @@
+name: Update progress
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/checklist.md"
+      - "scripts/update_progress.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-progress
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Generate progress table and card
+        run: python3 scripts/update_progress.py
+
+      - name: Commit changes
+        run: |
+          git add README.md progress-card.svg
+          if git diff --cached --quiet; then
+            echo "No progress changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update progress [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main
